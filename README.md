@@ -6,11 +6,7 @@
 | Projenin adı | AI Persona |
 | Konusu ve amacı | Kullanıcıların yazdıkları metinleri analiz ederek yazılı iletişim biçimleri hakkında geri bildirim sunan AI destekli web uygulaması |
 | Temel teknolojiler | Python 3.13, Flask 3.1.3, Google Gemini API (google-genai 3.8.0), Pydantic 2.14.4, HTML, CSS, JavaScript |
-| Canlı demo URL | _(yayına alınınca eklenecek)_ |
-| GitHub kaynak kod | _(depo açılınca eklenecek)_ |
-| Öğrenci | M. Miraç Gündüz |
-| Dersin adı ve kodu | _(eklenecek)_ |
-| Danışman | Öğr. Gör. Celal DEMİR |
+| GitHub kaynak kod | https://github.com/TurkiyeSwost/aipersona |
 
 Belgeler: [Proje makalesi](PROJE_MAKALESI.md) · [Yol haritası](docs/yol-haritasi/README.md) · [Gemini kurulumu](GEMINI_KURULUM.md) · [Yayına alma](docs/YAYINA_ALMA.md)
 
